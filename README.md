@@ -2,7 +2,7 @@
 <h1 align="center">Heatzy Local</h1>
 <p align="center">Local control for Wi-Fi-configured Heatzy Onyx radiators.</p>
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-1.0.2-156A73">
+<img alt="Version" src="https://img.shields.io/badge/version-1.0.3-156A73">
 <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
 <img alt="Home Assistant" src="https://img.shields.io/badge/Home_Assistant-2026.10.1%2B-41BDF5">
 <img alt="Protocol" src="https://img.shields.io/badge/control-local_LAN-F47735">
@@ -19,15 +19,14 @@ Once Wi-Fi is configured, operation is local: no Gizwits account, cloud token or
 
 Home Assistant **2026.10.1** is the tested version and declared minimum. Only **Heatzy Onyx**, product key `bb10d064f8de409db633b750faa22a52`, has been tested.
 
-### HACS custom repository
+### HACS
 
-1. Open HACS → Custom repositories.
-2. Add `https://github.com/lugio/heatzy-local` as **Integration**.
-3. Download Heatzy (local), then restart Home Assistant.
-4. Open Settings → Devices & services → Add integration → **Heatzy (local)**.
-5. Enter the radiator's LAN IP address.
+Heatzy (local) is part of the default HACS catalogue.
 
-This custom-repository installation does not imply inclusion in the default HACS catalogue.
+1. Open HACS and search for **Heatzy (local)**.
+2. Download it, then restart Home Assistant.
+3. Open Settings → Devices & services → Add integration → **Heatzy (local)**.
+4. Enter the radiator's LAN IP address.
 
 ### Manual installation
 
