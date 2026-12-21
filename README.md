@@ -9,6 +9,8 @@
 </p>
 <p align="center"><a href="README.fr.md">Français</a> · <a href="docs/README.md">Documentation</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/lugio/heatzy-local/releases/latest">Releases</a></p>
 
+<p align="center"><img src="docs/assets/device-page.png" width="640" alt="A Heatzy Onyx radiator in Home Assistant: climate control, setpoints, internal temperature and override settings"></p>
+
 ## Before you start
 
 **Connect the radiator to your Wi-Fi first.** This integration does not provision its network connection. The current setup method uses the Heatzy app; see the [Wi-Fi and Home Assistant setup guide](docs/pairing.md). App-free Wi-Fi onboarding is being researched, not claimed as a supported feature.
