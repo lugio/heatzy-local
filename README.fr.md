@@ -11,6 +11,8 @@ les écritures par relecture. Le cloud Gizwits n'est pas nécessaire à son fonc
 [Historique](CHANGELOG.md) · [Documentation](docs/README.md) ·
 [Contribuer](CONTRIBUTING.md) · [Sécurité](SECURITY.md)
 
+<p align="center"><img src="docs/assets/device-page.png" width="640" alt="Un radiateur Heatzy Onyx dans Home Assistant : pilotage, consignes, température interne et dérogation"></p>
+
 ## Ce qu'elle apporte
 
 | | |
