@@ -7,7 +7,7 @@ Pilotez vos radiateurs **Heatzy** depuis Home Assistant **sans passer par le clo
 L'intégration communique directement avec l'appareil sur le réseau local et vérifie
 les écritures par relecture. Le cloud Gizwits n'est pas nécessaire à son fonctionnement.
 
-**Version : [1.0.2](https://github.com/lugio/heatzy-local/releases/tag/v1.0.2)** ·
+**Version : [1.0.3](https://github.com/lugio/heatzy-local/releases/tag/v1.0.3)** ·
 [Historique](CHANGELOG.md) · [Documentation](docs/README.md) ·
 [Contribuer](CONTRIBUTING.md) · [Sécurité](SECURITY.md)
 
@@ -38,15 +38,13 @@ et joignable sur le LAN ; la mise en réseau initiale sans l'application n'est p
 
 ### Par HACS
 
-Ce dépôt peut être ajouté comme dépôt personnalisé HACS de catégorie Integration.
-Il n'est pas déclaré comme intégré au catalogue HACS par défaut.
+Heatzy (local) fait partie du catalogue HACS par défaut.
 Pour la connexion Wi-Fi initiale, suivez d'abord le [guide d'appairage](docs/pairing.md).
 
-1. HACS → Intégrations → menu ⋮ → **Dépôts personnalisés**
-2. Ajoutez l'URL de ce dépôt, catégorie **Integration**
-3. Installez « Heatzy (local) », puis redémarrez Home Assistant
-4. **Paramètres → Appareils et services → Ajouter une intégration → Heatzy (local)**
-5. Saisissez l'adresse IP du radiateur
+1. Ouvrez HACS et cherchez **Heatzy (local)**
+2. Téléchargez-la, puis redémarrez Home Assistant
+3. **Paramètres → Appareils et services → Ajouter une intégration → Heatzy (local)**
+4. Saisissez l'adresse IP du radiateur
 
 ### Manuellement
 
